@@ -1,0 +1,11 @@
+models/
+results/
+results_mock/
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+*.egg-info/
+results_run1/
+
+results_run1/

@@ -1,0 +1,388 @@
+{
+  "name": "q2_k",
+  "synthetic": false,
+  "file_size_mb": 718.0024719238281,
+  "load_s": 3.392454299999372,
+  "peak_rss_mb": 755.2734375,
+  "quality": {
+    "correct": 31,
+    "total": 40,
+    "accuracy": 0.775,
+    "ci_low": 0.6249660359590695,
+    "ci_high": 0.8768404674532148,
+    "unparsed": 0,
+    "records": [
+      {
+        "id": "q01",
+        "expected": "A",
+        "predicted": "B",
+        "raw": "B. Sydney",
+        "correct": false
+      },
+      {
+        "id": "q02",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Au",
+        "correct": true
+      },
+      {
+        "id": "q03",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. 56\n\nExplanation:",
+        "correct": true
+      },
+      {
+        "id": "q04",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Mercury",
+        "correct": true
+      },
+      {
+        "id": "q05",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Pacific Ocean",
+        "correct": true
+      },
+      {
+        "id": "q06",
+        "expected": "B",
+        "predicted": "C",
+        "raw": "C. 10",
+        "correct": false
+      },
+      {
+        "id": "q07",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. 301",
+        "correct": true
+      },
+      {
+        "id": "q08",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. CSS\n\nD. CSS",
+        "correct": true
+      },
+      {
+        "id": "q09",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Carbon dioxide\n\nThe correct answer",
+        "correct": true
+      },
+      {
+        "id": "q10",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. 12",
+        "correct": true
+      },
+      {
+        "id": "q11",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Jane Austen",
+        "correct": true
+      },
+      {
+        "id": "q12",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Nile",
+        "correct": true
+      },
+      {
+        "id": "q13",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. SELECT",
+        "correct": true
+      },
+      {
+        "id": "q14",
+        "expected": "B",
+        "predicted": "D",
+        "raw": "D. 212\n\nExplanation",
+        "correct": false
+      },
+      {
+        "id": "q15",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Rand",
+        "correct": true
+      },
+      {
+        "id": "q16",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. 6\n\nA hexagon",
+        "correct": true
+      },
+      {
+        "id": "q17",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Stack\n\nAnswer: A.",
+        "correct": true
+      },
+      {
+        "id": "q18",
+        "expected": "B",
+        "predicted": "A",
+        "raw": "A. Saturn\n\nThe largest planet in",
+        "correct": false
+      },
+      {
+        "id": "q19",
+        "expected": "C",
+        "predicted": "B",
+        "raw": "B. 25",
+        "correct": false
+      },
+      {
+        "id": "q20",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. [1, 2,",
+        "correct": true
+      },
+      {
+        "id": "q21",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Mitochondria",
+        "correct": true
+      },
+      {
+        "id": "q22",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. 1969",
+        "correct": true
+      },
+      {
+        "id": "q23",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Central Processing Unit\n\nC.",
+        "correct": true
+      },
+      {
+        "id": "q24",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. 2",
+        "correct": true
+      },
+      {
+        "id": "q25",
+        "expected": "A",
+        "predicted": "D",
+        "raw": "D. 212\n\nExplanation",
+        "correct": false
+      },
+      {
+        "id": "q26",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Heart",
+        "correct": true
+      },
+      {
+        "id": "q27",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. O(log n)",
+        "correct": true
+      },
+      {
+        "id": "q28",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Tokyo",
+        "correct": true
+      },
+      {
+        "id": "q29",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Dolphin\n\nDolphin is",
+        "correct": true
+      },
+      {
+        "id": "q30",
+        "expected": "B",
+        "predicted": "D",
+        "raw": "D. 2048",
+        "correct": false
+      },
+      {
+        "id": "q31",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. HTTPS",
+        "correct": true
+      },
+      {
+        "id": "q32",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Diamond\n\nD. Diamond",
+        "correct": true
+      },
+      {
+        "id": "q33",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. 7",
+        "correct": true
+      },
+      {
+        "id": "q34",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. git clone",
+        "correct": true
+      },
+      {
+        "id": "q35",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. 300,0",
+        "correct": true
+      },
+      {
+        "id": "q36",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Linux",
+        "correct": true
+      },
+      {
+        "id": "q37",
+        "expected": "A",
+        "predicted": "D",
+        "raw": "D. 360 degrees",
+        "correct": false
+      },
+      {
+        "id": "q38",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Albert Einstein",
+        "correct": true
+      },
+      {
+        "id": "q39",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Vitamin D",
+        "correct": true
+      },
+      {
+        "id": "q40",
+        "expected": "D",
+        "predicted": "B",
+        "raw": "B. China",
+        "correct": false
+      }
+    ]
+  },
+  "speed": {
+    "runs": [
+      {
+        "ttft_s": 1.2234427000003052,
+        "tokens": 128,
+        "tokens_per_sec": 3.9956433141315078
+      },
+      {
+        "ttft_s": 0.24831989999984216,
+        "tokens": 128,
+        "tokens_per_sec": 2.121048888002334
+      },
+      {
+        "ttft_s": 0.2656051000012667,
+        "tokens": 128,
+        "tokens_per_sec": 2.5443761233822095
+      },
+      {
+        "ttft_s": 0.20130150000113645,
+        "tokens": 128,
+        "tokens_per_sec": 2.943818598912365
+      },
+      {
+        "ttft_s": 0.21467610000036075,
+        "tokens": 128,
+        "tokens_per_sec": 2.8584288671839873
+      },
+      {
+        "ttft_s": 1.7762911999998323,
+        "tokens": 128,
+        "tokens_per_sec": 3.1701060615893577
+      },
+      {
+        "ttft_s": 0.1628579999996873,
+        "tokens": 128,
+        "tokens_per_sec": 3.2321185648996784
+      },
+      {
+        "ttft_s": 0.1670352000001003,
+        "tokens": 128,
+        "tokens_per_sec": 2.3397393203570376
+      },
+      {
+        "ttft_s": 0.15992429999823798,
+        "tokens": 128,
+        "tokens_per_sec": 2.632919674148509
+      },
+      {
+        "ttft_s": 0.23371140000017476,
+        "tokens": 128,
+        "tokens_per_sec": 2.996178628951967
+      },
+      {
+        "ttft_s": 1.8879128000007768,
+        "tokens": 128,
+        "tokens_per_sec": 2.4173866856082378
+      },
+      {
+        "ttft_s": 0.20161320000261185,
+        "tokens": 128,
+        "tokens_per_sec": 2.6090903885242134
+      },
+      {
+        "ttft_s": 2.997026699998969,
+        "tokens": 128,
+        "tokens_per_sec": 2.7382319823407824
+      },
+      {
+        "ttft_s": 0.20919670000148471,
+        "tokens": 128,
+        "tokens_per_sec": 1.8412687956519092
+      },
+      {
+        "ttft_s": 0.23593690000052447,
+        "tokens": 128,
+        "tokens_per_sec": 3.1935357204326666
+      }
+    ],
+    "tps_mean": 2.7755927742744504,
+    "tps_sd": 0.5232918115701174,
+    "ttft_p50": 0.23371140000017476,
+    "ttft_p95": 2.220646970000235
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "logical_cpus": 4,
+    "ram_gb": 6.0,
+    "python": "3.10.0"
+  },
+  "timestamp": "2026-12-06T23:21:03+00:00"
+}

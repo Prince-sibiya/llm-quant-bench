@@ -1,0 +1,55 @@
+# Real benchmark config. Edit the rules BEFORE your first run, then leave them alone.
+# Moving a threshold after seeing the numbers makes the pass/fail check meaningless.
+
+model_dir: models
+results_dir: results
+
+# Three compression levels of the same model. Check the exact file names on the
+# Hugging Face page for repo_id before downloading; they occasionally change.
+models:
+  - name: q8_0          # least compressed: used as the quality baseline
+    repo_id: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+    filename: qwen2.5-1.5b-instruct-q8_0.gguf
+  - name: q4_k_m        # popular middle ground
+    repo_id: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+    filename: qwen2.5-1.5b-instruct-q4_k_m.gguf
+  - name: q2_k          # most compressed: expect a quality drop
+    repo_id: Qwen/Qwen2.5-1.5B-Instruct-GGUF
+    filename: qwen2.5-1.5b-instruct-q2_k.gguf
+
+inference:
+  n_ctx: 1024
+  n_threads: null   # null = llama.cpp default. Try your physical core count if results look slow.
+  seed: 0
+
+quality:
+  questions_path: data/questions.jsonl
+  max_tokens: 8     # the answer is a single letter
+
+speed:
+  max_tokens: 128
+  warmup: 1         # throwaway runs before timing starts
+  repeats: 5        # timed runs per prompt (3 prompts x 5 = 15 timed runs)
+  prompts:
+    - "Explain in simple terms how a computer stores files on a hard drive."
+    - "Write a short story about a lighthouse keeper who finds a message in a bottle."
+    - "List the main differences between a stack and a queue, with a small example of each."
+
+# Acceptance rules. Written for an 8 GB, CPU-only laptop BEFORE any real run.
+# FROZEN once you start: do not edit after seeing results.
+rules:
+  baseline: q8_0                # compression is judged against this model
+
+  # --- Quality ---
+  max_quality_drop_points: 10   # vs baseline. 10 points = 4 of 40 questions. With only 40
+                                # questions this catches big losses, not small ones.
+  min_accuracy_pct: 60          # absolute floor for every model (random guessing scores 25%)
+  max_unparsed_pct: 5           # replies with no A-D letter. If higher, the score is
+                                # measuring formatting failures, not knowledge.
+
+  # --- Speed ---
+  min_tokens_per_sec: 5         # about human reading speed: the lowest usable chat speed
+  max_p95_ttft_s: 3             # slowest typical wait before the first word appears
+
+  # --- Memory ---
+  max_peak_memory_mb: 2048      # 25% of an 8 GB machine, leaving room for the OS and other apps

@@ -1,0 +1,4 @@
+model,file_size_mb,accuracy,ci_low,ci_high,correct,total,unparsed,tokens_per_sec_mean,tokens_per_sec_sd,ttft_p50_s,ttft_p95_s,peak_rss_mb,load_s,synthetic
+q8_0,1807,0.9500,0.8350,0.9862,38,40,0,2.70,0.94,0.245,11.525,1613,7.09,False
+q4_k_m,1066,0.9500,0.8350,0.9862,38,40,0,5.02,0.98,0.164,1.842,982,3.37,False
+q2_k,718,0.7750,0.6250,0.8768,31,40,0,2.78,0.52,0.234,2.221,755,3.39,False

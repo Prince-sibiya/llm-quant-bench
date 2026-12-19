@@ -1,0 +1,388 @@
+{
+  "name": "q4_k_m",
+  "synthetic": false,
+  "file_size_mb": 1065.5600891113281,
+  "load_s": 3.368816099999094,
+  "peak_rss_mb": 982.26953125,
+  "quality": {
+    "correct": 38,
+    "total": 40,
+    "accuracy": 0.95,
+    "ci_low": 0.834958291820748,
+    "ci_high": 0.9861796228538989,
+    "unparsed": 0,
+    "records": [
+      {
+        "id": "q01",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Canberra",
+        "correct": true
+      },
+      {
+        "id": "q02",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Au",
+        "correct": true
+      },
+      {
+        "id": "q03",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. 56",
+        "correct": true
+      },
+      {
+        "id": "q04",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Mercury",
+        "correct": true
+      },
+      {
+        "id": "q05",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Pacific Ocean",
+        "correct": true
+      },
+      {
+        "id": "q06",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. 10",
+        "correct": true
+      },
+      {
+        "id": "q07",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. 404",
+        "correct": true
+      },
+      {
+        "id": "q08",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. CSS",
+        "correct": true
+      },
+      {
+        "id": "q09",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Carbon dioxide",
+        "correct": true
+      },
+      {
+        "id": "q10",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. 12",
+        "correct": true
+      },
+      {
+        "id": "q11",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. William Shakespeare",
+        "correct": true
+      },
+      {
+        "id": "q12",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Nile",
+        "correct": true
+      },
+      {
+        "id": "q13",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. SELECT",
+        "correct": true
+      },
+      {
+        "id": "q14",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. 100",
+        "correct": true
+      },
+      {
+        "id": "q15",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Rand",
+        "correct": true
+      },
+      {
+        "id": "q16",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. 6",
+        "correct": true
+      },
+      {
+        "id": "q17",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Stack",
+        "correct": true
+      },
+      {
+        "id": "q18",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Jupiter",
+        "correct": true
+      },
+      {
+        "id": "q19",
+        "expected": "C",
+        "predicted": "B",
+        "raw": "B. 25",
+        "correct": false
+      },
+      {
+        "id": "q20",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. [1, 2,",
+        "correct": true
+      },
+      {
+        "id": "q21",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Mitochondria",
+        "correct": true
+      },
+      {
+        "id": "q22",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. 1969",
+        "correct": true
+      },
+      {
+        "id": "q23",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Central Processing Unit",
+        "correct": true
+      },
+      {
+        "id": "q24",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. 2",
+        "correct": true
+      },
+      {
+        "id": "q25",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. 32",
+        "correct": true
+      },
+      {
+        "id": "q26",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Heart",
+        "correct": true
+      },
+      {
+        "id": "q27",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. O(log n)",
+        "correct": true
+      },
+      {
+        "id": "q28",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Tokyo",
+        "correct": true
+      },
+      {
+        "id": "q29",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. Dolphin",
+        "correct": true
+      },
+      {
+        "id": "q30",
+        "expected": "B",
+        "predicted": "D",
+        "raw": "D. 2048",
+        "correct": false
+      },
+      {
+        "id": "q31",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. HTTPS",
+        "correct": true
+      },
+      {
+        "id": "q32",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Diamond",
+        "correct": true
+      },
+      {
+        "id": "q33",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. 7",
+        "correct": true
+      },
+      {
+        "id": "q34",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. git clone",
+        "correct": true
+      },
+      {
+        "id": "q35",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. 300,0",
+        "correct": true
+      },
+      {
+        "id": "q36",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Linux",
+        "correct": true
+      },
+      {
+        "id": "q37",
+        "expected": "A",
+        "predicted": "A",
+        "raw": "A. 180 degrees",
+        "correct": true
+      },
+      {
+        "id": "q38",
+        "expected": "B",
+        "predicted": "B",
+        "raw": "B. Albert Einstein",
+        "correct": true
+      },
+      {
+        "id": "q39",
+        "expected": "C",
+        "predicted": "C",
+        "raw": "C. Vitamin D",
+        "correct": true
+      },
+      {
+        "id": "q40",
+        "expected": "D",
+        "predicted": "D",
+        "raw": "D. Russia",
+        "correct": true
+      }
+    ]
+  },
+  "speed": {
+    "runs": [
+      {
+        "ttft_s": 0.160836000002746,
+        "tokens": 128,
+        "tokens_per_sec": 5.632962089344619
+      },
+      {
+        "ttft_s": 0.15597479999996722,
+        "tokens": 128,
+        "tokens_per_sec": 4.110694170917428
+      },
+      {
+        "ttft_s": 0.20636930000182474,
+        "tokens": 128,
+        "tokens_per_sec": 3.4468366416527867
+      },
+      {
+        "ttft_s": 0.16751990000193473,
+        "tokens": 128,
+        "tokens_per_sec": 4.524051555479057
+      },
+      {
+        "ttft_s": 0.1853847999991558,
+        "tokens": 128,
+        "tokens_per_sec": 4.8057774011510315
+      },
+      {
+        "ttft_s": 1.8275216999973054,
+        "tokens": 128,
+        "tokens_per_sec": 5.820605616690135
+      },
+      {
+        "ttft_s": 0.218044799999916,
+        "tokens": 128,
+        "tokens_per_sec": 5.17960813238266
+      },
+      {
+        "ttft_s": 0.16445389999717008,
+        "tokens": 128,
+        "tokens_per_sec": 5.967898327162196
+      },
+      {
+        "ttft_s": 0.19138309999834746,
+        "tokens": 128,
+        "tokens_per_sec": 6.149696721410357
+      },
+      {
+        "ttft_s": 0.15969010000117123,
+        "tokens": 128,
+        "tokens_per_sec": 5.7950009647767375
+      },
+      {
+        "ttft_s": 1.8752838000000338,
+        "tokens": 128,
+        "tokens_per_sec": 4.178686628592615
+      },
+      {
+        "ttft_s": 0.16322289999880013,
+        "tokens": 128,
+        "tokens_per_sec": 4.570199854947468
+      },
+      {
+        "ttft_s": 0.15345479999814415,
+        "tokens": 128,
+        "tokens_per_sec": 6.1088385109490435
+      },
+      {
+        "ttft_s": 0.14282440000170027,
+        "tokens": 128,
+        "tokens_per_sec": 5.8359266713336515
+      },
+      {
+        "ttft_s": 0.159483999999793,
+        "tokens": 128,
+        "tokens_per_sec": 3.237905609248694
+      }
+    ],
+    "tps_mean": 5.024312593069232,
+    "tps_sd": 0.9764392567271248,
+    "ttft_p50": 0.16445389999717008,
+    "ttft_p95": 1.841850329998124
+  },
+  "hardware": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "processor": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "logical_cpus": 4,
+    "ram_gb": 6.0,
+    "python": "3.10.0"
+  },
+  "timestamp": "2026-12-06T23:36:10+00:00"
+}

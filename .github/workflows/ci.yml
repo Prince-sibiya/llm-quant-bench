@@ -1,0 +1,15 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml psutil matplotlib pytest
+      - run: pytest -q
+      # Pipeline smoke test on synthetic data. Real model benchmarks run locally.
+      - run: PYTHONPATH=src python -m qbench run --config config.mock.yaml
+      - run: PYTHONPATH=src python -m qbench check --config config.mock.yaml

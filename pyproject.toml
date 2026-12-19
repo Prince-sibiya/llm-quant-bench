@@ -1,0 +1,20 @@
+[project]
+name = "llm-quant-bench"
+version = "0.1.0"
+description = "Benchmark a small LLM at different quantisation levels with pass/fail acceptance rules"
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0", "psutil>=5.9", "matplotlib>=3.7"]
+
+[project.scripts]
+qbench = "qbench.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
