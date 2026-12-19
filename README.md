@@ -147,7 +147,7 @@ You need Python 3.10 or newer and Git. The results above were produced on Window
 
 ```bash
 # 1. Get the code and create an isolated environment
-git clone <your-repo-url> llm-quant-bench
+git clone https://github.com/Prince-sibiya/llm-quant-bench.git
 cd llm-quant-bench
 python -m venv .venv
 .venv\Scripts\activate            # Windows
